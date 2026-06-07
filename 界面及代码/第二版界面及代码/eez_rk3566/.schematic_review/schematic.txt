@@ -1,0 +1,308 @@
+                       1                                                                2                                    3                                    4                                             5                                   6
+                                                                                                                                                 SMF05C
+                                                                                                                                                                                                                    GND
+
+    太阳能及电源输入        Solar_In
+                                                                                                                         USIM_RST                          USIM_CLK
+                                                                                                                                                                           GND
+                                                                                                                                                                                                 10kΩ
+                                                                                                                                                                                                         VBAT             1
+                                                                                                                                                                                                                          2
+                                                                                                                                                                                                                            Air780EP
+                                                                                                                                                                                                                             GND
+                                                                                                                                                                                                                                                      109
+                                                                                                                                                                                             PWRKEY                          RESERVED     RESERVED
+            SOLAR_IN
+                  1                                                                                                                                                                                                       3                           108
+
+
+
+
+                                                                                                                                                                 GND
+                     1                                          LED2                                                                                                                                                         RESERVED     RESERVED
+                  2                                                        10kΩ                                     USIM_VDD                                                                                              4                           107
+                     2                     DONE                                    SOLAR_IN                                                                                                        10uF                      RESERVED     AGPIOWU1
+                                                                                                                                                                              100nF                                       5                           106
+                                                                                                                                                                                                        GND                  AU_OUT           AGPIO5
+                                                                                                                                                                                                                          6                           105
+A               GND                                             LED1                                                                                                               Nano SIM                         PWRKEY7 RESERVED       WAKEUP1
+                                                                                                                                                                                                                                                      104                 A
+                                                                           10kΩ                                                                          USIM_DATA               1                                           PWRKEY       RESERVED
+                                           CHRG                                    SOLAR_IN                                                                              USIM_VDD                                         8                           103
+                      Bat_In
+                                                                                               MCU主控部分                                                                   USIM_RST2
+                                                                                                                                                                                    VCC
+                                                                                                                                                                                    RST                                   9
+                                                                                                                                                                                                                             VCAMA
+                                                                                                                                                                                                                             ADC0
+                                                                                                                                                                                                                                          RESERVED
+                                                                                                                                                                                                                                          AGPIOWU0
+                                                                                                                                                                                                                                                      102
+
+
+
+
+                                                                                                                                                                                                              GND
+            VBAT    1                                                                                                                                                    USIM_CLK3                  8                    10                           101
+                      1                                                                                                                                                             CLK SHELL                                GND           WAKEUP0
+                    2                                                                                                                                                            4                                  USIM_DATA
+                                                                                                                                                                                                                         11                           100
+                      2                                                                                                                                                             DETECT                                   USIM_DAT          IO_SET
+
+
+
+
+                                                                                                                                                                          GND
+                                                          GND                                                                     GND                                            5                                  USIM_RST
+                                                                                                                                                                                                                         12                           99
+                                                                                                                                                                                    GND                                      USIM_RST         AGPIO3
+                                                                                                                                                                                 6                    GND           USIM_CLK
+                                                                                                                                                                                                                         13                           98
+                                                                                                                                                                                    VPP                                      USIM_CLK     RESERVED
+                GND                                                                                                          USBC1                                               7
+                                                                                                                                                                         USIM_DATA                                  USIM_VDD
+                                                                                                                                                                                                                         14                           97
+                                                                                                                                                                                    I/O                                      USIM_VDD          GPIO12
+                                         CN3163           9                                                                                                                                                         RESET_N
+                                                                                                                                                                                                                         15                           96
+                                                                                                                                                                                                                             RESET_N             ADC1
+
+
+
+
+                                                                                                                                       0
+                                                                                                                                       1
+                                                                                                                                                                                                                         16                           95
+                                                                                                                                                                                                                             NET_STATUS           GND
+                               GND GND
+
+
+
+
+                                                                                                                                 GND
+
+
+
+
+                                                                                                                                                     GND
+                                          1            8                                                                  B1                    A12                            10kΩ                                      17                           94
+                2.7kΩ                       TEMP    FB                                                                         GND        GND                                                                                MAIN_RXD             GND
+
+
+
+
+                                                                                                                                       0
+                                                                                                                                       0
+      GND
+
+
+
+
+                                          2            7                   CHRG                                                                                                                                          18                           93
+                                            ISET CHRG#                     DONE                                                                                   USIM_VDD                                                   MAIN_TXD             GND
+                                          3            6                                                                                                                                                                 19                           92
+    SOLAR_IN                                GND DONE#                                   VBAT                              B4
+                                                                                                                     USB_VBUS                   A9 USB_VBUS                                                                  MAIN_DTR             GND
+                                          4            5                                                       R9              VBUS     VBUS                                                                             20                           91
+                    D1                      VIN    BAT                                                                    B5
+                                                                                                                        CC2                     A8                                                                           MAIN_RI              GND
+            SS14                                                                                                               CC2       SBU1                                                                            21                           90
+                                                                                  C2                                      B6
+                                                                                                                     USB_D+                     A7 USB_D-                      HC-RF-IPEX0303-01                             MAIN_DCD             GND
+                                 C1                                                                            5.1kΩ           DP2        DN1                                                                            22                           89
+                                                                                  1uF                                     B7
+                                                                                                                     USB_D-                     A6 USB_D+                                                                    MAIN_CTS             GND
+                                 1uF                                                                                           DN2         DP1                R8 5.1kΩ                                                   23                           88
+                                                                                                                          B8                    A5                                                                           MAIN_RTS             GND
+
+
+
+
+                                                                                                                                                                                      4
+                                                                                                           GND                 SBU2        CC1
+                                                                                                                                                      CC1                                                           VCC_1V8
+                                                                                                                                                                                                                         24                           87
+                                                                                                                                                                                                                             VDD_EXT      RESERVED
+
+
+
+
+                                                                                                                                                                                                 GND
+                                                                                                                          B9
+                                                                                                                     USB_VBUS                   A4 USB_VBUS                 3         2                                  25                           86
+                                                                                                                               VBUS VBUS                                                                                     STATUS          SPI_CLK
+                                                                                                                                                                                                                         26                           85     GND
+                                                                           GND                                                                                    GND                                                        I2S_MCLK      SPI_MOSI
+B                                                                                                                                                                                                                        27                           84                  B
+
+
+
+
+                                                                                                                                                                                      1
+                       GND                                                                                                                                                                                                   GND           SPI_MISO
+
+
+
+
+                                                                                                                                 GND
+
+
+
+
+                                                                                                                                                     GND
+                                                                                                                         B12                    A1                                                                       28                           83
+                                                                                                                               GND        GND
+
+
+
+
+                                                                                                                                       0
+                                                                                                                                       0
+                                                                                                                                                                                                 LTE_ANT                     AUX_RXD           SPI_CS
+                                                                                                                                                                                                                         29                           82 USB_BOOT
+                                                                                                                                                                                                                             AUX_TXD      USB_BOOT
+                                                                                                                                                                                                                         30                           81
+
+
+
+
+                                                                                                           USB_VBUS
+
+
+
+
+                                                                                                                                       2
+                                                                                                                                       3
+                                 XC6206
+                                  U4                                VCC                                                                                                                                                      I2S_BCK            GPIO5
+                                                                                                                                                                                                  NC                     31                           80
+                                                                                                                                                                                           0Ω                                I2S_LRCK           GPIO4
+                                         Vout 2                                                                                                                                                                          32                           79
+                                                                                                                             TYPE-C-31-M-12
+                                                                                                                                                                                                                             I2S_DIN       USIM_DET
+
+
+
+                                                                                                CC2
+
+
+
+
+                                                                                                                      CC1
+                                                                                                                                                                                                                         33                           78
+                   VBAT                                                                                                           GND                                                                                        I2S_DOUT         LCD_TE
+                               3 Vin                                                                                                                                                                                     34                           77
+                                                                                                                                                                                             GND                    LTE_ANT  GND                 ADC2
+                                                                    10uF                                                                             R7                                    NC                            35                           76
+                                                                                                                                            I2C_SDA           VCC_1V8                                                        LTE_ANT             ADC3
+                                         GND 1                                                                                                                                                                           36
+                                                                                                                                                                                                                             GND          RESERVED
+                                                                                                                                                                                                                                                      75
+                                                                                                                      SRV05-4
+                                                                                                6
+
+
+
+                                                                                                           5
+
+
+
+                                                                                                                      4
+                       10uF                                                                                                                          4.7kΩ                                                               37                           74
+                                                                                                                                                                                                                             GND          RESERVED
+                                                                                                                                                     R6                                                                  38                           73
+                                                          GND GND                                                                           I2C_SCL           VCC_1V8                 GND                                    DBG_RXD              GND
+                                                                                                                                                                                                                         39                           72
+
+
+
+
+                                                                                                                                                                                                                                                                    GND
+                                                                                                                                                                                                                             DBG_TXD              GND
+
+
+
+
+                                                                                                                                                                                                        GND
+                                                                                                                                                     4.7kΩ                                                               40                           71
+                   GND                                                                                                                                                                                                       GND                  GND
+                                                                                                                                                                                                                         41                           70
+                                                                                                                                                                                                                             GND                  GND
+                                                                                                                                                                                                    VBAT                 42                           69
+                                                                                                                                                                                                                             VBAT         RESERVED
+                                                                                                                                               GND                                                                       43                           68
+                                                                                                                                                                                                             10nF 100nF      VBAT         RESERVED
+                                                                                                                                                   U7                                                                    44                           67 I2C_SCL
+                                                                                                                                                                                                                             RESERVED        I2C_SCL
+                                                                                                                                                                                                   470uF                 45                           66 I2C_SDA
+                                                                                                                                                 1                     14                                                    GND             I2C_SDA
+                                                                                                                                                    SDO/SA0       SDA                                                    46                           65
+    RESET/BOOT按键
+                                                                                                USB_D+ 1
+
+
+
+                                                                                                           2
+
+
+
+                                                                                                                      USB_D- 3
+
+                                                                                                                                          I2C_SDA2                     13                                                    GND          USIM2_VDD
+                                                                                                                                          I2C_SCL3  SDx           SCL                                                    47                           64
+                                                                                                                                                                       12 VCC_1V8                                            GND          USIM2_DAT
+C                                                                                                                                         INT1   4
+                                                                                                                                                    SCx            CS
+                                                                                                                                                                       11
+                                                                                                                                                                                                                         48
+                                                                                                                                                                                                                             GND          USIM2_RST
+                                                                                                                                                                                                                                                      63                  C
+                                                                                                                                     VCC_1V8 5 INT1                NC
+                                                                                                                                                                       10
+                                                                                                                                                                                                                         49
+                                                                                                                                                                                                                             LCD_RST      USIM2_CLK
+                                                                                                                                                                                                                                                      62
+                                                                                                           GND                                      VDDIO          NC                                                    50                           61 USB_VBUS
+                                                                                                                                                 6                     9                                    GND              LCD_DOUT            VBUS
+                                                                                                                                            100nF GND            INT2                                             GND    51                           60 USB_D-
+
+
+
+
+                                                                                                                                                                                           VCC
+                                                                                                                                                 7                     8                                                     LCD_RS          USB_DN
+                                                                                                                                                    GND           VDD                                                    52                           59 USB_D+
+                                                                                                                                                                              100nF                                          LCD_CS           USB_DP
+                                                                                                                                                   LSM6DSDTR                                                             53                           58
+                                                                                                                                                                                                                    INT1 54 LCD_CLK            GPIO14
+                                                                                                                                                                                                                                                      57
+                                                                                                                                                                                                                             GPIO3             GPIO15
+                                                                                                                                                                                                                         55                           56
+                                                                                                                                                                                                                             GPIO6              GPIO7
+                           1SW1 2                                   RESET_N
+                                                                                                                                           GND
+                                                                100nF                                                                                                           GND
+                           3         4
+                                                VCC_1V8
+
+
+
+
+                                                      10kΩ
+                                                                                                                                                                                                                创建日期               2026-04-13
+                    GND
+                                                                                                                      原理图                                      Schematic1                                       更新日期               2026-05-13
+                                                              GND
+                                                                                                                      板子                                         Board1                                         图页                 P1
+                           1SW2 2              USB_BOOT
+                                                                                                                      绘制
+D                                                                                                                                                                                                                                                                         D
+                           3         4
+                                                                                                                      审阅                                                                                Air780EP 太阳能
+             VCC_1V8
+                                          10kΩ
+                                                                                                                                                                       版本         尺寸                                页        1       共      1
+                                         GND
+                                                                                                                                                                       V1.0           A4                                  嘉立创EDA
+                       1                                                                2                                    3                                    4                                             5                                   6
+

@@ -1,0 +1,11 @@
+修改static int gpio_pin = 107; 这个参数后面的数字来对应GPIO
+GPIO3_B2	106 (32 x 3 + 8 x 1 + 2)
+然后执行下面的操作
+cd ~/ds18b20_test		//到ds18b20_test目录下
+make					//编译生成ds18b20_driver.ko
+先pgrep main 然后kill那个进程号再执行下面
+sudo rmmod ds18b20_driver			//如果提示 "Module is in use"，说明你的 C 程序还在读那个文件，请先杀掉 C 程序。
+sudo cp ds18b20_driver.ko /lib/modules/$(uname -r)/kernel/drivers/misc/		//用新生成的 .ko 文件去覆盖系统目录里旧的文件
+sudo depmod -a							//刷新依赖
+sudo modprobe ds18b20_driver				//重新加载
+dmesg | tail								//验证修改是否生效，如果看到新的引脚号，说明修改成功了！

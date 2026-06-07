@@ -1,0 +1,43 @@
+{
+	"last_time":	"2024.06.18 04:30",
+	"last_data":	{
+		"input_start_time_hour":	2,
+		"input_start_time_min":	1,
+		"shift_duration_hour_1":	7,
+		"shift_duration_min_1":	0,
+		"shift_duration_hour_2":	8,
+		"shift_duration_min_2":	0,
+		"shift_duration_hour_3":	9,
+		"shift_duration_min_3":	0,
+		"sample_times_1":	1,
+		"sample_times_2":	2,
+		"sample_times_3":	3,
+		"motor_cw_seconds_1":	5,
+		"motor_stop_seconds_1":	4,
+		"motor_ccw_seconds_1":	3,
+		"unit_motor_cw_seconds_1":	"m",
+		"unit_motor_stop_seconds_1":	"s",
+		"unit_motor_ccw_seconds_1":	"m",
+		"unit_bucket_number_selection":	2,
+		"auto_start_hour":	1,
+		"auto_start_min":	2,
+		"auto_shift_duration_hour":	2,
+		"auto_shift_duration_min":	3,
+		"auto_sample_time":	6,
+		"motor_cw_seconds_2":	5,
+		"motor_stop_seconds_2":	9,
+		"motor_ccw_seconds_2":	1,
+		"unit_motor_cw_seconds_2":	"m",
+		"unit_motor_stop_seconds_2":	"s",
+		"unit_motor_ccw_seconds_2":	"m",
+		"unit_bucket_number_selection_1":	1,
+		"address":	"",
+		"gateway":	"",
+		"dns":	"",
+		"phonenum":	"",
+		"warning_tem":	0
+	},
+	"temp":	{
+		"2025-08-25":	[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+	}
+}
